@@ -41,6 +41,14 @@ bun test tests/
 
 The C# checks exercise the production stacking code against lightweight game doubles, including 1,000 randomized inventories. The TypeScript package checks and JavaScript version checks use Bun's test runner.
 
+## In-game tab checks
+
+During manual play, merge several stacks with a single click. Check for one inventory move sound and a short puff of dust around the button. Click again with no partial stacks remaining and verify that only the regular click plays without restarting the dust. Repeat on the other panel.
+
+Open a chest with partial stacks of the same material in both panels. On each tab, check the button face, the emblem above the wood, the corners and the narrow strips of wood outside the button. Each should highlight and press the same key. The visible key stays 56 Ã— 24 UI units on both panels.
+
+Click the exposed wood to merge stacks. Check that the other panel stays unchanged and that clicking again has no effect. Click the adjoining inventory slot and the gaps above and below the wood to verify that they never activate Stack. Repeat while dragging an item to check that the item stays on the cursor.
+
 ## Package
 
 The Release build above includes the packaging target. The TypeScript script creates and validates
@@ -72,6 +80,10 @@ Repository Actions settings:
 
 - Variable `THUNDERSTORE_NAMESPACE`: `Swiftfingers`.
 - Secret `TCLI_AUTH_TOKEN`: a service-account access token for that Thunderstore team.
+
+## Shipping an exact playtested archive
+
+For a build tested locally, record its SHA-256 and relative archive path in `releases/vMAJOR.MINOR.PATCH.sha256` using the format in `releases/v1.1.0.sha256`. Push the source and checksum to main, create a GitHub release draft targeting that commit and upload the tested ZIP. Then push its matching version tag. CI checks the source and validates the draft checksum before publishing those same bytes to GitHub and Thunderstore. Prepare Nexus Mods from that same DLL. A missing draft or mismatched checksum stops publication.
 
 ## Release
 

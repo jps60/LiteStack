@@ -5,7 +5,7 @@
     <RootNamespace>LiteStack</RootNamespace>
     <LangVersion>12</LangVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Swiftfingers</Authors>
   </PropertyGroup>
   <ItemGroup>
@@ -14,6 +14,7 @@
     <Reference Include="$(ManagedDir)/UnityEngine*.dll;$(ManagedDir)/Unity.TextMeshPro.dll;$(ManagedDir)/assembly_utils.dll;$(ManagedDir)/assembly_guiutils.dll" Private="false" />
     <Reference Include="$(BepInExDir)/core/BepInEx.dll" Private="false" />
     <Reference Include="$(BepInExDir)/core/0Harmony.dll" Private="false" />
+    <EmbeddedResource Include="../../assets/artwork/*.png" LogicalName="LiteStack.%(Filename)%(Extension)" />
   </ItemGroup>
   <Target Name="ValidateGameReferences" BeforeTargets="ResolveReferences">
     <Error Condition="!Exists('$(ManagedDir)/assembly_valheim.dll')" Text="Valheim assemblies were not found in $(ManagedDir). Set GameDir or ManagedDir to your installation." />

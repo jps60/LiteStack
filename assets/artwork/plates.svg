@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#584f3e"/><stop offset=".55" stop-color="#aa9976"/><stop offset="1" stop-color="#75684f"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#201d18"/><stop offset=".45" stop-color="#635947"/><stop offset=".51" stop-color="#332d26"/><stop offset="1" stop-color="#171613"/>
+    </linearGradient>
+    <g id="plate" stroke-linejoin="round">
+      <path d="M2 8 16 1 30 8V11L16 18 2 11Z" fill="url(#edge)" stroke="#241f18" stroke-width="1.4"/>
+      <path d="M2 8 16 1 30 8 16 15Z" fill="url(#metal)" stroke="#baab8d" stroke-width=".8"/>
+      <path d="M2 8 16 15 30 8" fill="none" stroke="#ebd9af" stroke-width="1.2"/>
+      <path d="M16 15V18" stroke="#837258"/>
+    </g>
+  </defs>
+  <use href="#plate" y="13"/><use href="#plate" y="6.5"/><use href="#plate"/>
+</svg>

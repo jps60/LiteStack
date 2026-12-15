@@ -1,7 +1,7 @@
 {
   "name": "LiteStack",
   "author": "Swiftfingers",
-  "version_number": "1.0.0",
+  "version_number": "1.1.0",
   "website_url": "https://github.com/jps60/LiteStack",
   "description": "Consolidate partial stacks in your inventory or open chest without transferring items.",
   "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]
